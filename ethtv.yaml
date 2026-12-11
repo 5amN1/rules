@@ -9,6 +9,7 @@ payload:
   - DOMAIN-SUFFIX,notescrassula.com
   - DOMAIN-SUFFIX,notessedum.com
   - DOMAIN-KEYWORD,newapp
+  - DOMAIN-KEYWORD,abcant
 #ETH
   - DOMAIN-SUFFIX,176868.cloud
   - DOMAIN-SUFFIX,276868.cloud
